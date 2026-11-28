@@ -6,6 +6,8 @@ It is aimed at merchants who publish manuals, datasheets, brochures, certificate
 
 Product page: [Magento 2 Product Attachments](https://kishansavaliya.com/magento-2-product-attachments.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Attach one or more files, or a single external link, to an attachment record, and assign that record to any number of products, catalog categories and CMS pages.
@@ -216,7 +218,7 @@ The `panth_product_attachment*` tables, the `panth_productattachments/*` rows in
 ## Support
 
 - Product page: [Magento 2 Product Attachments](https://kishansavaliya.com/magento-2-product-attachments.html)
-- Contact form: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
 - Email: kishansavaliyakb@gmail.com
 - Issues: [GitHub issues](https://github.com/mage2sk/module-product-attachments/issues)
 
