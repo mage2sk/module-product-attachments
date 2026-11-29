@@ -222,6 +222,10 @@ The `panth_product_attachment*` tables, the `panth_productattachments/*` rows in
 - Email: kishansavaliyakb@gmail.com
 - Issues: [GitHub issues](https://github.com/mage2sk/module-product-attachments/issues)
 
+## Community
+
+Join [CTRL + ALT + AI](https://discord.gg/jkpZJfQGYP), a free Discord community to share prompts, compare AI tools, and learn from real experiments with agents and automation.
+
 ## Documentation
 
 [USER_GUIDE.md](USER_GUIDE.md) walks through configuration, attachment types, creating attachments, assigning them to products, categories and CMS pages, multi-file management, download analytics, unused file cleanup, the widget, customer group restrictions, sample data and troubleshooting.
