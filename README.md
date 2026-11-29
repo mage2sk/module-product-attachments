@@ -34,7 +34,7 @@ Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed 
 |---|---|
 | Magento Open Source | 2.4.4 to 2.4.8 |
 | Adobe Commerce | 2.4.4 to 2.4.8 |
-| PHP | 8.1, 8.2, 8.3, 8.4 (`~8.1.0||~8.2.0||~8.3.0||~8.4.0` in `composer.json`) |
+| PHP | 8.1, 8.2, 8.3, 8.4, 8.5 (`~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0` in `composer.json`) |
 | Themes | Hyva, Luma |
 
 Composer constraints on Magento packages: `magento/framework` ^103.0, `magento/module-catalog` ^104.0, `magento/module-customer` ^103.0, `magento/module-sales` ^103.0, `magento/module-cms` ^104.0, `magento/module-store` ^101.1, `magento/module-widget` ^101.2, `magento/module-backend` ^102.0, `magento/module-media-storage` ^100.4, `magento/module-ui` ^101.2.
@@ -42,7 +42,7 @@ Composer constraints on Magento packages: `magento/framework` ^103.0, `magento/m
 ## Requirements
 
 - Magento Open Source or Adobe Commerce 2.4.4 to 2.4.8.
-- PHP 8.1, 8.2, 8.3 or 8.4.
+- PHP 8.1, 8.2, 8.3, 8.4 or 8.5.
 - `mage2kishan/module-core` ^1.0 (module `Panth_Core`). It is a Composer dependency and is installed automatically. It provides the admin menu group, the theme detection used to switch to the Hyva templates and the theme configuration hook registered in `etc/frontend/di.xml`.
 - Bootstrap Icons 1.11.3 (MIT licence) are shipped in `view/frontend/web/css/bootstrap-icons/` and loaded from the store's static files; no third-party host is contacted.
 
