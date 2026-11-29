@@ -49,14 +49,14 @@ class TypeDataProvider extends AbstractDataProvider
 
             $typeData['stores'] = $this->getTypeStores($type->getTypeId());
 
-            $this->loadedData[$type->getTypeId()] = $typeData;
+            $this->loadedData[$type->getTypeId() ?? ''] = $typeData;
         }
 
         $data = $this->dataPersistor->get('panth_productattachment_type');
         if (!empty($data)) {
             $type = $this->collection->getNewEmptyItem();
             $type->setData($data);
-            $this->loadedData[$type->getTypeId()] = $type->getData();
+            $this->loadedData[$type->getTypeId() ?? ''] = $type->getData();
             $this->dataPersistor->clear('panth_productattachment_type');
         }
 

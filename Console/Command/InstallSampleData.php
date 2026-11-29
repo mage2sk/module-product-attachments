@@ -315,7 +315,6 @@ class InstallSampleData extends Command
             imagepng($img);
         }
         $imageData = ob_get_clean();
-        imagedestroy($img);
 
         return $imageData;
     }

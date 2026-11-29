@@ -56,7 +56,7 @@ class AttachmentDataProvider extends AbstractDataProvider
         if (!empty($data)) {
             $attachment = $this->collection->getNewEmptyItem();
             $attachment->setData($data);
-            $this->loadedData[$attachment->getAttachmentId()] = $attachment->getData();
+            $this->loadedData[$attachment->getAttachmentId() ?? ''] = $attachment->getData();
             $this->dataPersistor->clear('panth_productattachment');
         }
 
