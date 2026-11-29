@@ -218,7 +218,7 @@ The `panth_product_attachment*` tables, the `panth_productattachments/*` rows in
 ## Support
 
 - Product page: [Magento 2 Product Attachments](https://kishansavaliya.com/magento-2-product-attachments.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - Issues: [GitHub issues](https://github.com/mage2sk/module-product-attachments/issues)
 
